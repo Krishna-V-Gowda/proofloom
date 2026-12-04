@@ -13,12 +13,12 @@ authors = [{ name = "Krishna V. Gowda" }]
 keywords = ["fintech", "reconciliation", "auditability", "human-in-the-loop", "reliability"]
 dependencies = [
   "fastapi>=0.165,<0.166",
-  "httpx>=0.28,<0.29",
+  "httpx>=0.28,<0.30",
   "matplotlib>=3.10,<3.12",
   "numpy>=2.3,<2.5",
   "pydantic>=2.13,<2.15",
   "scikit-learn>=1.8,<1.10",
-  "uvicorn>=0.48,<0.55",
+  "uvicorn>=0.48,<0.56",
 ]
 
 [project.optional-dependencies]
