@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use Proofloom in research or teaching, please cite it as below."
+title: "Proofloom"
+type: software
+version: "1.0.0"
+date-released: 2026-09-04
+license: MIT
+authors:
+  - family-names: Gowda
+    given-names: Krishna V.
+    orcid: "https://orcid.org/0009-0006-8712-2183"
+    affiliation: "Vidyashilp University"
+repository-code: "https://github.com/Krishna-V-Gowda/proofloom"
+abstract: "Verification-first settlement close: deterministic financial controls and human review own the close, while a held-out ranker orders ambiguous evidence."
+keywords:
+  - "reconciliation"
+  - "financial controls"
+  - "auditability"
+  - "verification"
+  - "fintech"
