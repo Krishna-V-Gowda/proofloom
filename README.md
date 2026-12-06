@@ -15,6 +15,11 @@
   <a href="docs/TECHNICAL_REPORT.md"><strong>Technical report</strong></a>
 </p>
 
+<p align="center">
+  <a href="https://youtu.be/AHW604cG4ik"><img src="https://img.youtube.com/vi/AHW604cG4ik/maxresdefault.jpg" alt="Watch the Proofloom technical demo on YouTube" width="720"></a><br>
+  <a href="https://youtu.be/AHW604cG4ik"><strong>▶ Watch the technical demo</strong></a>
+</p>
+
 > **See it run live:** your browser rebuilds settlement `set_demo_04` from its 21 payments and refuses the close over a ₹1.37 gap. [Open the live proof](https://krishna-v-gowda.github.io/systems/proofloom.html). Part of [Krishna V. Gowda's portfolio](https://krishna-v-gowda.github.io/).
 
 ![Proofloom technical cover](assets/cover.svg)
