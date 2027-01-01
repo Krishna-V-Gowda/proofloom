@@ -1,9 +1,9 @@
-fastapi==0.165.0
+fastapi==0.170.3
 httpx==0.29.0
 matplotlib==3.11.2
 numpy==2.4.6
-opentelemetry-api==1.45.3
+opentelemetry-api==1.46.2
 pydantic==2.14.4
 pytest==9.2.0
 scikit-learn==1.9.1
-uvicorn==0.55.0
+uvicorn==0.58.0
